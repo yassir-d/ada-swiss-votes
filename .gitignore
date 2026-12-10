@@ -1,0 +1,15 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.conda/
+
+# Editor and system files
+.vscode/
+.DS_Store
+
+# Raw downloads (re-created by code/01_get_data.py)
+data/raw/
